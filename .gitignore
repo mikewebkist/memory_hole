@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.egg-info
+docs/
+annie_hall.html
+markdown/
+markdown/I hate this meme about gardens - by Ben Dreyfuss/_page_0_Picture_6.jpeg
